@@ -5,7 +5,7 @@ ISI PROYEK
   render.js                                      -> render per babak -> klip MP4 bisu
   .github/workflows/render-video.yml             -> workflow utama (6 babak paralel + gabung FFmpeg)
   .github/workflows/render-video-berurutan.yml   -> cadangan (1 job, berurutan)
-  assets/                                        -> taruh 22 foto di sini (lihat PANDUAN/DAFTAR_FOTO.md)
+  assets/                                        -> 22 foto SUDAH terpasang (lihat PANDUAN/DAFTAR_FOTO.md)
   PANDUAN/                                       -> daftar foto + naskah voiceover
 
 LANGKAH
@@ -15,8 +15,9 @@ LANGKAH
 3. Unggah SEMUA isi hasil ekstrak. Folder .github harus ikut. Kalau Chrome tidak mau mengunggah folder
    tersembunyi, buat manual: Add file > Create new file > ketik  .github/workflows/render-video.yml
    lalu tempel isi file yang sama.
-4. Unggah foto ke folder assets/ dengan nama PERSIS sesuai PANDUAN/DAFTAR_FOTO.md.
-   Foto yang belum ada tidak membuat render gagal (muncul placeholder), jadi boleh render uji dulu.
+4. Folder assets/ (sekitar 16 MB, 22 foto) ikut diunggah. Ganti foto kapan saja dengan nama file yang sama.
+   Foto yang hilang tidak membuat render gagal (muncul placeholder).
+   Unggah di GitHub web dibatasi 100 file per sekali unggah dan 25 MB per file; paket ini aman.
 5. Ganti NAMA_MAHASISWA di timeline.js baris 5 (ikon pensil di GitHub).
 6. Tab Actions > "Render Video Afrika 330 detik (per babak, paralel)" > Run workflow.
 7. Tunggu sekitar 10-20 menit. Di run yang selesai, bagian Artifacts, unduh

@@ -1,7 +1,7 @@
 # NASKAH VOICEOVER — Gerakan Kemerdekaan Negara-Negara Afrika (05:30)
 
 Format: `mm:ss - mm:ss` = waktu di video. Kata dalam kurung = panduan pelafalan (jangan dibaca). Baris `VISUAL:` = penanda untuk menaruh SFX di CapCut.
-Tempo baca: sekitar 2,3 kata per detik. Ambil napas di tanda titik. Rekam per segmen supaya mudah dipotong.
+Trek SFX siap pakai: lihat paket SFX (sfx-track-330s.mp3, taruh di detik 0). Tempo baca: sekitar 2,3 kata per detik. Ambil napas di tanda titik. Rekam per segmen supaya mudah dipotong.
 
 ## BABAK 1 — PEMBUKAAN (00:00–00:40)
 
