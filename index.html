@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gerakan Kemerdekaan Negara-Negara Afrika</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Playfair+Display:wght@700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<!-- Panggung 1920x1080. Semua animasi = fungsi dari waktu (window.seekTo). Tidak ada audio. -->
+<div id="stage" class="paper">
+  <div id="world">
+    <div id="scenes"></div>
+    <div id="wipe"></div>
+  </div>
+  <div id="hud"></div>
+  <div id="fx">
+    <canvas id="grain" width="480" height="270"></canvas>
+    <div id="roll"></div>
+    <div id="scan"></div>
+    <div id="vig"></div>
+    <div id="track"></div>
+  </div>
+</div>
+<div id="ctl"><input id="rng" type="range" min="0" max="330" step="0.033" value="0"><span id="lbl">0.0</span></div>
+<script src="timeline.js"></script>
+<script src="engine.js"></script>
+</body></html>
