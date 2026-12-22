@@ -11,7 +11,8 @@ const W = 1920, H = 1080, FPS = 30;
 const CRF = process.env.CRF || '24';
 
 (async () => {
-  const browser = await chromium.launch({ args: ['--no-sandbox', '--disable-dev-shm-usage', '--hide-scrollbars', '--force-color-profile=srgb'] });
+  const browser = await chromium.launch({ args: ['--no-sandbox', '--disable-dev-shm-usage', '--hide-scrollbars', '--force-color-profile=srgb', '--disable-gpu', '--disable-partial-raster', '--disable-skia-runtime-opts',
+    '--disable-threaded-animation', '--disable-checker-imaging', '--disable-image-animation-resync', '--run-all-compositor-stages-before-draw'] });
   const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text()); });
   page.on('pageerror', e => console.log('[pageerror]', e.message));
@@ -30,7 +31,7 @@ const CRF = process.env.CRF || '24';
     '-y', '-loglevel', 'error',
     '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-an',                                   // WAJIB bisu: tanpa track audio
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', CRF, '-pix_fmt', 'yuv420p',
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', CRF, '-maxrate', '3400k', '-bufsize', '6800k', '-pix_fmt', 'yuv420p',
     '-profile:v', 'high', '-level', '4.1', '-r', String(FPS), '-g', String(FPS), '-bf', '2',
     '-movflags', '+faststart', OUT
   ], { stdio: ['pipe', 'inherit', 'inherit'] });

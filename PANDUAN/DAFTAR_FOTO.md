@@ -1,33 +1,31 @@
-# DAFTAR FOTO WAJIB (22 file) — semua SUDAH ada di folder `assets/`
+# DAFTAR FOTO (22 slot, folder assets/)
 
-Semua 22 file sudah terpasang di `assets/` (20 dari paket Commons Anda, 2 dari foto yang Anda kirim di chat).
-Nama file harus tetap persis sama. Foto tertentu boleh diganti kapan saja dengan nama yang sama.
-Bingkai 16:9 untuk foto lanskap. Potret yang kepalanya terpotong di 16:9 memakai bingkai tegak (nkrumah, fln-aljazair, kenyatta, mandela-1994) dan dua peta memakai bingkai tegak sesuai bentuk peta supaya terbaca.
+TETAP = file sudah ada. BARU = belum ada; selama belum diunggah, video memakai foto lama (kolom "Cadangan") beserta keterangan lamanya. Placeholder "FOTO BELUM ADA" hanya muncul bila keduanya tidak ada.
+Utamakan foto lebar minimal 1400 px. Periksa lisensi, lalu catat di KREDIT_FOTO.md.
 
-| No | Nama file (assets/) | Babak | Muncul (detik) | Bingkai | 1 kata kunci (kalau mau ganti foto) |
-|----|---------------------|-------|----------------|---------|-------------------------------------|
-| 1 | eropa-hancur.jpg | 1 | 10.8–20 | 16:9 | Berlin 1945 ruins |
-| 2 | peta-kolonial.png | 1 | 20.3–26 | tegak (peta) | Africa colonial map 1939 |
-| 3 | konferensi-bandung.jpg | 1 | 26.2–33 | 16:9 | Konferensi Asia Afrika 1955 |
-| 4 | bourguiba.jpg | 2 | 40.8–58 | 16:9 | Habib Bourguiba 1956 |
-| 5 | ghana-1957.jpg | 2 | 58.2–70 | 16:9 | Ghana independence 1957 Accra |
-| 6 | nkrumah.jpg | 2 | 70.2–86 | tegak | Kwame Nkrumah |
-| 7 | nigeria-1960.jpg | 3 | 122.5–138 | 16:9 | Nigeria independence 1960 |
-| 8 | senghor.jpg | 3 | 126.7–138 | 16:9 | Leopold Sedar Senghor |
-| 9 | somalia-1960.jpg | 3 | 130.9–138 | 16:9 | Somalia independence 1960 |
-| 10 | lumumba.jpg | 3 | 138.3–149 | 16:9 | Patrice Lumumba 1960 |
-| 11 | peta-merdeka.png | 3 | 149.3–160 | tegak (peta) | Decolonization of Africa map |
-| 12 | fln-aljazair.jpg | 4 | 170.2–185 | tegak | Algerian War of Independence FLN |
-| 13 | aljazair-1962.jpg | 4 | 185.2–199 | 16:9 | Algeria independence 1962 Algiers |
-| 14 | mau-mau.jpg | 4 | 199.2–213 | 16:9 | Mau Mau Uprising |
-| 15 | kenyatta.jpg | 4 | 213.2–224 | tegak | Jomo Kenyatta |
-| 16 | cabral.jpg | 5 | 240.3–256 | 16:9 | Amilcar Cabral |
-| 17 | angola-gerilya.jpg | 5 | 241.5–256 | 16:9 | Angolan War of Independence |
-| 18 | revolusi-anyelir.jpg | 5 | 256.2–270 | 16:9 | Carnation Revolution 1974 |
-| 19 | samora-machel.jpg | 5 | 270.2–285 | 16:9 | Samora Machel |
-| 20 | zimbabwe-1980.jpg | 6 | 285.3–297 | 16:9 | Zimbabwe independence 1980 |
-| 21 | namibia-1990.jpg | 6 | 290.8–297 | 16:9 | Namibia independence 1990 |
-| 22 | mandela-1994.jpg | 6 | 297.3–309 | tegak | Nelson Mandela 1994 election |
+| Nama file | Status | Babak | Detik | Orientasi | Kata kunci | Cadangan |
+|---|---|---|---|---|---|---|
+| `eropa-hancur.jpg` | TETAP | 1 | 10–20 | Lanskap | Reichstag ruins Berlin 1945 | - |
+| `peta-kolonial.png` | TETAP | 1 | 20–26 | Tegak | Africa colonial map 1939 | - |
+| `konferensi-bandung.jpg` | TETAP | 1 | 26–33 | Lanskap | Asian African Conference Bandung 1955 plenary | - |
+| `bourguiba.jpg` | TETAP | 2 | 40–58 | Lanskap | Habib Bourguiba 1956 | - |
+| `ghana-perayaan-1957.jpg` | BARU | 2 | 58–70 | Lanskap | Ghana independence celebrations 1957 Accra | ghana-1957.jpg |
+| `nkrumah.jpg` | TETAP | 2 | 70–86 | Tegak | Kwame Nkrumah portrait | - |
+| `nigeria-1960.jpg` | TETAP | 3 | 122–138 | Lanskap | Balewa independence speech 1960 | - |
+| `senghor.jpg` | TETAP | 3 | 126–138 | Tegak | Leopold Sedar Senghor portrait | - |
+| `somalia-1960.jpg` | TETAP | 3 | 130–138 | Lanskap | Somalia independence 1960 flag Hargeisa | - |
+| `lumumba.jpg` | TETAP | 3 | 138–149 | Lanskap | Patrice Lumumba Brussels 1960 | - |
+| `peta-merdeka.png` | TETAP | 3 | 149–160 | Tegak | political map of Africa 1962 | - |
+| `fln-aljazair.jpg` | TETAP | 4 | 170–185 | Tegak | Larbi Ben M'hidi portrait | - |
+| `aljazair-kerumunan-1962.jpg` | BARU | 4 | 185–199 | Lanskap | Algiers independence crowd July 1962 | aljazair-1962.jpg |
+| `mau-mau-tahanan.jpg` | BARU | 4 | 199–213 | Lanskap | Mau Mau detention camp Kenya | mau-mau.jpg |
+| `kenyatta.jpg` | TETAP | 4 | 213–224 | Tegak | Jomo Kenyatta portrait | - |
+| `cabral.jpg` | TETAP | 5 | 240–256 | Lanskap | Amilcar Cabral | - |
+| `angola-pejuang.jpg` | BARU | 5 | 241–256 | Lanskap | Angolan guerrillas patrol 1970s | angola-gerilya.jpg |
+| `anyelir-tank-1974.jpg` | BARU | 5 | 256–270 | Lanskap | Carnation Revolution tank Lisbon 1974 | revolusi-anyelir.jpg |
+| `samora-machel-1975.jpg` | BARU | 5 | 270–285 | Lanskap | Samora Machel 1975 | samora-machel.jpg |
+| `zimbabwe-perayaan-1980.jpg` | BARU | 6 | 285–297 | Lanskap | Zimbabwe independence celebrations 1980 | zimbabwe-1980.jpg |
+| `namibia-upacara-1990.jpg` | BARU | 6 | 291–297 | Lanskap | Namibia independence ceremony Windhoek 1990 | namibia-1990.jpg |
+| `mandela-1994.jpg` | TETAP | 6 | 297–309 | Tegak | Nelson Mandela 1994 | - |
 
-Foto yang resolusinya rendah (agak buram): aljazair-1962.jpg (460 px), revolusi-anyelir.jpg (500 px), namibia-1990.jpg (800 px).
-Lisensi dan sumber: lihat `PANDUAN/KREDIT_FOTO.md`.
+**Wajib cek setelah mengunggah foto BARU:** keterangan di bingkai (di timeline.js, `cap:`) harus cocok dengan isi foto. Jika tokoh terpotong, atur `pos:` (mis. `center 20%`) dan `depth:` (titik fokus x,y dalam persen).
